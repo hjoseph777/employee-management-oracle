@@ -1,0 +1,101 @@
+>> Starting database setup...
+>> 1. Creating schema (tables and sequences)...
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+PL/SQL procedure successfully completed.
+
+
+Table DEPARTMENTS created.
+
+
+Table EMPLOYEES created.
+
+
+Table SALARY_HISTORY created.
+
+
+Table PERFORMANCE_REVIEWS created.
+
+
+Table ATTENDANCE created.
+
+
+Index IDX_EMPLOYEES_DEPT created.
+
+
+Index IDX_SALARY_EMP created.
+
+
+Index IDX_ATTENDANCE_DATE created.
+
+>> 2. Compiling procedures...
+
+Procedure ADD_EMPLOYEE compiled
+
+
+Procedure UPDATE_EMPLOYEE_SALARY compiled
+
+>> 3. Compiling functions...
+
+Function GET_AVG_PERFORMANCE_RATING compiled
+
+>> 4. Creating triggers...
+
+Trigger TRG_SALARY_UPDATE compiled
+
+>> 5. Creating views...
+
+View EMPLOYEE_DETAILS_VIEW created.
+
+
+View EMPLOYEE_PERFORMANCE_VIEW created.
+
+>> 6. Inserting sample data...
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+1 row updated.
+
+
+1 row updated.
+
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+1 row inserted.
+
+
+Commit complete.
+
+🚀 Setup complete! Your Employee Management System is ready. See setup.log for details.
